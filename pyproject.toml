@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "real-estate-underwriter"
+version = "1.0.0"
+description = "Terminal-based real estate investment underwriting tool"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "rich>=13.7.0",
+    "playwright>=1.40.0",
+    "homeharvest>=0.8.0",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "pydantic>=2.0.0",
+    "questionary>=2.0.0",
+    "requests>=2.31.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4.0"]
+
+[project.scripts]
+underwriter = "underwriter.cli.app:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["underwriter*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

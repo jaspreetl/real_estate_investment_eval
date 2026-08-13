@@ -1,0 +1,20 @@
+{
+  "address": "123 Main St",
+  "city": "Jersey City",
+  "state": "NJ",
+  "zip_code": "07302",
+  "purchase_price": 650000,
+  "beds": 3,
+  "baths": 2.0,
+  "sqft": 1650,
+  "property_type": "single_family",
+  "year_built": 1985,
+  "annual_taxes": 10920,
+  "hoa_monthly": 0,
+  "lot_sqft": 2500,
+  "description": "Charming 3-bed home in downtown Jersey City.",
+  "zestimate": 655000,
+  "latitude": 40.7178,
+  "longitude": -74.0431,
+  "source_url": "https://www.zillow.com/homedetails/test/123_zpid/"
+}
